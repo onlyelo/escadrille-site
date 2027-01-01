@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escadrille, mods pour DCS World</title>
+<meta name="description" content="Escadrille installe et met à jour les mods GlobalEye, Tigre HAD et NH90 Caïman pour DCS World.">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:title" content="Escadrille by OnlYelo">
+<meta property="og:description" content="Un seul programme pour installer le GlobalEye, le Tigre et le Caïman dans DCS World.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://api.fleet-commander.space/escadrille/images/globaleye_nuage.jpg">
+<link rel="icon" href="icone.png">
+<link rel="preload" as="image" href="img/globaleye_nuage.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="haut">
+	<a class="marque" href="#accueil">ESCADRILLE <span>by OnlYelo</span></a>
+	<nav aria-label="Sections"><a href="#mods">Les mods</a><a href="#lanceur">Le lanceur</a><a href="#installer">Installer</a></nav>
+</header>
+
+<main>
+<section class="scene" id="accueil">
+	<div class="fonds" aria-hidden="true">
+		<img src="img/globaleye_nuage.webp" alt="" class="la" data-fond="globaleye">
+		<img data-src="img/tigre_rasant.webp" alt="" data-fond="tigre">
+		<img data-src="img/nh90_vol.webp" alt="" data-fond="nh90">
+	</div>
+	<div class="dire">
+		<h1>Avions et hélicos des armées françaises pour DCS World</h1>
+		<p>Escadrille les installe dans votre jeu et les tient à jour.</p>
+		<a class="prendre" href="https://api.fleet-commander.space/escadrille/Escadrille.exe">Télécharger Escadrille</a>
+		<p class="note">Windows 10 et 11, <span id="poids">9,3 Mo</span><span id="version"></span></p>
+	</div>
+	<div class="choix" role="group" aria-label="Voir un mod">
+		<button type="button" aria-pressed="true" data-mod="globaleye"><b>GlobalEye</b><span data-etat="globaleye">Disponible</span></button>
+		<button type="button" aria-pressed="false" data-mod="tigre"><b>Tigre HAD</b><span data-etat="tigre">Bientôt</span></button>
+		<button type="button" aria-pressed="false" data-mod="nh90"><b>NH90 Caïman</b><span data-etat="nh90">Bientôt</span></button>
+	</div>
+</section>
+
+<div id="mods">
+<article class="mod" style="--c:#f08a24">
+	<div class="texte">
+		<h2><img src="img/globaleye_logo.webp" alt="SAAB GlobalEye" width="700" height="135" loading="lazy"></h2>
+		<p>Un grand radar sur le dos, deux pilotes devant, cinq opérateurs derrière. Il ne tire pas : il voit loin, identifie et prévient les autres.</p>
+		<dl><div><dt>Rôle</dt><dd>Guet aérien</dd></div><div><dt>Équipage</dt><dd>2 pilotes, 5 opérateurs</dd></div><div><dt>État</dt><dd data-etat="globaleye">Disponible</dd></div></dl>
+	</div>
+	<img class="g" src="img/globaleye_decollage.webp" alt="Le GlobalEye au décollage, au soleil couchant" loading="lazy">
+	<img src="img/globaleye_planche.webp" alt="Le poste de pilotage du GlobalEye" loading="lazy">
+	<img src="img/globaleye_operateur.webp" alt="Le poste d'un opérateur radar" loading="lazy">
+</article>
+<article class="mod" style="--c:#a9bf5f">
+	<div class="texte">
+		<h2><img src="img/tigre_logo.webp" alt="EC665 Tigre HAD" width="700" height="250" loading="lazy"></h2>
+		<p>Deux places en tandem, viseur de toit, canon de 30 mm qui suit la caméra. La version française, du poste au casque.</p>
+		<dl><div><dt>Rôle</dt><dd>Appui et reconnaissance</dd></div><div><dt>Équipage</dt><dd>2 en tandem</dd></div><div><dt>État</dt><dd data-etat="tigre">Bientôt</dd></div></dl>
+	</div>
+	<img class="g" src="img/tigre_duo.webp" alt="Deux Tigre en vol au-dessus du désert" loading="lazy">
+	<img src="img/tigre_nez.webp" alt="Le nez et les deux postes du Tigre" loading="lazy">
+	<img src="img/tigre_poste.webp" alt="Le poste de pilotage du Tigre" loading="lazy">
+</article>
+<article class="mod" style="--c:#6fb6e3">
+	<div class="texte">
+		<h2><img src="img/nh90_logo.webp" alt="NH90 Caïman" width="623" height="300" loading="lazy"></h2>
+		<p>Le Caïman de l'armée de Terre : poste cliquable, soute, treuil, mitrailleuses de porte et équipage.</p>
+		<dl><div><dt>Rôle</dt><dd>Transport, assaut</dd></div><div><dt>Version</dt><dd>TTH, armée de Terre</dd></div><div><dt>État</dt><dd data-etat="nh90">Bientôt</dd></div></dl>
+	</div>
+	<img class="g" src="img/nh90_treuil.webp" alt="Treuillage et corde lisse sous le Caïman" loading="lazy">
+	<img src="img/nh90_soute.webp" alt="Les commandos assis dans la soute" loading="lazy">
+	<img src="img/nh90_poste.webp" alt="Le poste de pilotage du Caïman" loading="lazy">
+</article>
+</div>
+
+<section class="lanceur" id="lanceur">
+	<img src="img/lanceur.webp" alt="La page du GlobalEye dans Escadrille, avec le bouton Télécharger" width="1500" height="925" loading="lazy">
+	<div>
+		<h2>Tout se règle au même endroit</h2>
+		<ul>
+			<li><b>Missions et livrées au choix.</b> Vous n'ajoutez que celles que vous voulez.</li>
+			<li><b>Désactiver sans désinstaller.</b> Le mod sort de DCS, ses fichiers restent.</li>
+			<li><b>Mises à jour annoncées.</b> Cochez « Lancer avec Windows » pour être prévenu des nouveaux mods et des nouvelles versions.</li>
+			<li><b>Retrait propre.</b> Escadrille efface les fichiers du mod, pas le reste de votre jeu.</li>
+		</ul>
+	</div>
+</section>
+
+<section class="installer" id="installer">
+	<h2>Installer un mod</h2>
+	<ol>
+		<li><b>Ouvrez Escadrille.exe.</b> Rien d'autre à installer. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis « Exécuter quand même » : le programme n'est pas signé.</li>
+		<li><b>Fermez DCS et choisissez un mod.</b> Escadrille trouve votre dossier DCS. Vous pouvez en indiquer un autre.</li>
+		<li><b>Cliquez sur Télécharger.</b> Le GlobalEye pèse 2,2 Go à télécharger et 5 Go une fois installé.</li>
+	</ol>
+	<a class="prendre" href="https://api.fleet-commander.space/escadrille/Escadrille.exe">Télécharger Escadrille</a>
+</section>
+</main>
+
+<footer>
+	<p>Escadrille by OnlYelo</p>
+	<p>Mods de passionné, sans lien avec Eagle Dynamics, Saab, Airbus Helicopters ou NHIndustries. DCS World est une marque d'Eagle Dynamics. Les images sont des rendus 3D des mods.</p>
+</footer>
+<script src="page.js" defer></script>
+</body>
+</html>
